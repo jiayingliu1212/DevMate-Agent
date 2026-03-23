@@ -1,5 +1,8 @@
 from __future__ import annotations
 
+import os, certifi
+os.environ["SSL_CERT_FILE"] = certifi.where()
+
 import asyncio
 import logging
 from typing import Any
