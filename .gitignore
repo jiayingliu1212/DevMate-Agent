@@ -8,3 +8,18 @@ wheels/
 
 # Virtual environments
 .venv
+# ===== DevMate runtime cache =====
+.devmate/
+.idea/
+.DS_Store
+
+# ===== workspace runtime =====
+workspace/.env
+workspace/*.sqlite
+workspace/*.db
+workspace/*.log
+workspace/__pycache__/
+
+# ===== vector db / embeddings =====
+*.bin
+*.sqlite3
