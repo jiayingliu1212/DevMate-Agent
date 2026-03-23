@@ -1,19 +1,20 @@
-# FastAPI Project
+# Nearby Hiking Routes
 
-## Getting Started
+A Flask-based web application to display nearby hiking routes.
 
-### Prerequisites
+## Installation
 
-- Python 3.8+
+1. Clone the repository.
+2. Install dependencies using `poetry install`.
 
-### Installation
+## Running the Application
 
-```bash
-pip install -r requirements.txt
-```
+Run the application using `poetry run flask run`.
 
-### Running the Application
+## Contributing
 
-```bash
-uvicorn main:app --reload
-```
+Contributions are welcome! Please see the [CONTRIBUTING.md](CONTRIBUTING.md) file for details.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.

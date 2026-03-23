@@ -1,7 +1,17 @@
-[tool]
-devmate = {version = "0.1.0"}
 [tool.poetry]
-name = "nearby_hiking_routes"
+name = "hiking_website"
 version = "0.1.0"
+description = "A website to display nearby hiking trails."
+authors = ["DevMate"]
+
 [tool.poetry.dependencies]
-python = "{>=3.8}"
+python = "^3.9"
+flask = "^2.1"
+sqlalchemy = "^1.4"
+geopandas = "^0.10"
+flask-restful = "^0.3"
+flask-login = "^0.5"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,8 +1,7 @@
-import logging
-from fastapi import APIRouter, HTTPException
+from flask import Flask
 
-router = APIRouter()
+app = Flask(__name__)
 
-@router.get('/health')
+@app.route('/health')
 def health_check():
-    return {'status': 'ok'}
+    return 'Healthy'

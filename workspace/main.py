@@ -1,6 +1,10 @@
-from fastapi import FastAPI
-from health_check import router
+from flask import Flask
+from health_check import health_check
 
-app = FastAPI()
+app = Flask(__name__)
 
-app.include_router(router)
+# 注册健康检查路由
+app.add_url_rule('/health', 'health_check', health_check)
+
+if __name__ == '__main__':
+    app.run(debug=True)

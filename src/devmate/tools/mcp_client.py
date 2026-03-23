@@ -1,10 +1,15 @@
 from __future__ import annotations
 
 import logging
+import os
 from typing import Optional
 
+import certifi
 from langchain_mcp_adapters.client import MultiServerMCPClient
 from devmate.runtime.config import load_config
+
+# ⭐⭐⭐ 强制指定 TLS 证书路径（关键修复）
+os.environ["SSL_CERT_FILE"] = certifi.where()
 
 logger = logging.getLogger(__name__)
 
