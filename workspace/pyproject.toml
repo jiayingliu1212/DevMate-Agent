@@ -1,0 +1,7 @@
+[tool]
+devmate = {version = "0.1.0"}
+[tool.poetry]
+name = "nearby_hiking_routes"
+version = "0.1.0"
+[tool.poetry.dependencies]
+python = "{>=3.8}"

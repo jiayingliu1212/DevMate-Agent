@@ -1,0 +1,22 @@
+# DevMate 配置文件
+
+[model]
+ai_base_url = "http://host.docker.internal:11434"
+api_key = "ollama"
+model_name = "qwen2.5:7b"
+embedding_model_name = "nomic-embed-text"
+
+[search]
+tavily_api_key = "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"
+
+[mcp]
+host = "host.docker.internal"
+port = 8000
+
+[langsmith]
+langchain_tracing_v2 = true
+langchain_api_key = "your_langchain_api_key_here"
+
+[skills]
+skills_dir = ".skills"
+
