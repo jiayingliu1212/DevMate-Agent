@@ -28,14 +28,18 @@ async def get_mcp_client() -> MultiServerMCPClient:
     config = load_config()
     mcp_cfg = config["mcp"]
 
-    url = f"http://{mcp_cfg['host']}:{mcp_cfg['port']}/mcp"
+    # ⭐⭐⭐ docker override
+    base_url = os.getenv(
+        "MCP_BASE_URL",
+        f"http://{mcp_cfg['host']}:{mcp_cfg['port']}/mcp",
+    )
 
-    logger.info("Connecting MCP client to %s", url)
+    logger.info("Connecting MCP client to %s", base_url)
 
     _client = MultiServerMCPClient(
         {
             "web": {
-                "url": url,
+                "url": base_url,
                 "transport": "http",
             }
         }

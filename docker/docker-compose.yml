@@ -14,7 +14,8 @@ services:
 
     environment:
       - PYTHONPATH=/app/src
-      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - MCP_BASE_URL=http://host.docker.internal:8000/mcp
+      - OLLAMA_BASE_URL=http://host.docker.inter
 
     stdin_open: true
     tty: true
