@@ -177,35 +177,3 @@ uv run python -m devmate.cli.main
 ```
 docker compose down
 ```
-
-## 项目工程价值
-
-该项目重点展示：
-
-* AI Agent 系统架构设计能力
-* 本地大模型工程化落地能力
-* RAG 企业级知识系统构建能力
-* Tool-Augmented 推理架构实践经验
-* 工业级 Python 项目结构设计能力
-
-适用于：
-
-AI 应用工程岗位
-Agent 系统工程岗位
-大模型工程化岗位
-
----
-
-## 作者
-
-刘嘉颖
-利兹大学 计算机科学硕士
-
-研究方向：
-
-AI Agent 系统
-RAG 架构
-大模型工程化
-自主编程智能体
-
----
