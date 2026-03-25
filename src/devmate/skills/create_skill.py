@@ -17,5 +17,3 @@ path = create_and_save_skill(
     example_input="生成一个 FastAPI 项目，带 logging、中间件、健康检查接口",
     example_output="创建 main.py、pyproject.toml、logging_config.py、middleware.py、health_check.py",
 )
-
-print(path)
